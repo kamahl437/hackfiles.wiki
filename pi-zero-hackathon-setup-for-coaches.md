@@ -1,4 +1,4 @@
-#Initial pi zero setup
+# Initial pi zero setup
 Note - For the below steps, you will be writing in files on the root of a linux file system as interpreted by windows.  It looks strange but rasbian knows what to do once it boots.  _**Very important**_ that when you are writing these files you use 'lf' line endings as opposed to 'crlf'.  If you use VSCode you will see this as a drop down in the bottom right hand corner of the editor.  Other editors have similar options
  
 ## flash an OS
