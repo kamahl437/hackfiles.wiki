@@ -16,15 +16,19 @@ https://www.makeuseof.com/tag/directly-connect-raspberry-pi-without-internet/
 ## SSH on to that bad boy
 Take the card out and insert it in to your pi zero.  Insert a usb cable in to the port marked usb (not 'pwr in').
 If using over wifi get your ip address from the network admin and type:
+
 ssh pi@{pi ip address}
+
 password will be 'raspberry'
 
 If using over usb type:
+
 ssh pi@raspberrypi.local
+
 password will be 'raspberry'
 
 ## Build the program
-###Python
+### Python
 https://raspberrypihq.com/making-a-led-blink-using-the-raspberry-pi-and-python/
 
 ### Java (Harder setup)
