@@ -28,3 +28,4 @@ password will be 'raspberry'
 https://raspberrypihq.com/making-a-led-blink-using-the-raspberry-pi-and-python/
 
 ### Java (Harder setup)
+https://github.com/kamahl437/hackfiles/blob/master/javasetup.md
